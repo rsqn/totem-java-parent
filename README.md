@@ -55,3 +55,8 @@ From Project `java-libs-inventory`:
 ## Out of scope
 
 Authz product layer, Angular UI, Serverless Framework, Lombok.
+
+## Consumer PRs (TOT-10)
+
+- Ident: https://github.com/rsqn/totem-ident-service/pull/15
+- Accounts: https://github.com/rsqn/totem-accounts/pull/6
